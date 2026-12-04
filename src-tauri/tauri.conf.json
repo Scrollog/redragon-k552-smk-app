@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "K552",
+  "version": "0.1.0",
+  "identifier": "io.github.scrollog.k552",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "title": "K552", "width": 1280, "height": 760, "minWidth": 960, "minHeight": 600, "decorations": false, "shadow": true, "backgroundColor": "#1a1a19" }],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost",
+      "devCsp": "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost ws://localhost:1420"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "publisher": "Scrollog",
+    "shortDescription": "Configures a Redragon K552 keyboard with the SMK firmware",
+    "windows": { "nsis": { "installMode": "currentUser", "languages": ["PortugueseBR", "English"], "displayLanguageSelector": false } }
+  }
+}

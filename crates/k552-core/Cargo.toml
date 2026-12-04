@@ -1,0 +1,10 @@
+[package]
+name = "k552-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+thiserror = "2.0.21"
+ts-rs = { version = "12.0.1", features = ["no-serde-warnings"] }

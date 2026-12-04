@@ -1,0 +1,2472 @@
+{
+  "factory": [
+    {
+      "0": 39,
+      "1": 30,
+      "2": 31,
+      "3": 32,
+      "4": 33,
+      "5": 34,
+      "6": 35,
+      "7": 36,
+      "8": 37,
+      "9": 38,
+      "a": 4,
+      "acute": 47,
+      "alt_gr": 230,
+      "alt_left": 226,
+      "b": 5,
+      "backslash": 100,
+      "backspace": 42,
+      "bracket_left": 48,
+      "bracket_right": 50,
+      "c": 6,
+      "caps_lock": 57,
+      "cedilla": 51,
+      "comma": 54,
+      "ctrl_left": 224,
+      "ctrl_right": 228,
+      "d": 7,
+      "delete": 76,
+      "down": 81,
+      "e": 8,
+      "end": 77,
+      "enter": 40,
+      "equal": 46,
+      "esc": 41,
+      "f": 9,
+      "f1": 58,
+      "f10": 67,
+      "f11": 68,
+      "f12": 69,
+      "f2": 59,
+      "f3": 60,
+      "f4": 61,
+      "f5": 62,
+      "f6": 63,
+      "f7": 64,
+      "f8": 65,
+      "f9": 66,
+      "fn": 21025,
+      "g": 10,
+      "h": 11,
+      "home": 74,
+      "i": 12,
+      "insert": 73,
+      "j": 13,
+      "k": 14,
+      "l": 15,
+      "left": 80,
+      "m": 16,
+      "menu": 101,
+      "minus": 45,
+      "n": 17,
+      "o": 18,
+      "p": 19,
+      "page_down": 78,
+      "page_up": 75,
+      "pause": 72,
+      "period": 55,
+      "print_screen": 70,
+      "q": 20,
+      "quote": 53,
+      "r": 21,
+      "right": 79,
+      "s": 22,
+      "scroll_lock": 71,
+      "semicolon": 56,
+      "shift_left": 225,
+      "shift_right": 229,
+      "slash": 135,
+      "space": 44,
+      "t": 23,
+      "tab": 43,
+      "tilde": 52,
+      "u": 24,
+      "up": 82,
+      "v": 25,
+      "w": 26,
+      "win_left": 227,
+      "x": 27,
+      "y": 28,
+      "z": 29
+    },
+    {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "a": 1,
+      "acute": 1,
+      "alt_gr": 1,
+      "alt_left": 1,
+      "b": 1,
+      "backslash": 1,
+      "backspace": 1,
+      "bracket_left": 1,
+      "bracket_right": 1,
+      "c": 1,
+      "caps_lock": 1,
+      "cedilla": 1,
+      "comma": 1,
+      "ctrl_left": 1,
+      "ctrl_right": 1,
+      "d": 1,
+      "delete": 1,
+      "down": 32327,
+      "e": 1,
+      "end": 1,
+      "enter": 1,
+      "equal": 1,
+      "esc": 32335,
+      "f": 1,
+      "f1": 179,
+      "f10": 170,
+      "f11": 169,
+      "f12": 177,
+      "f2": 181,
+      "f3": 178,
+      "f4": 175,
+      "f5": 172,
+      "f6": 171,
+      "f7": 174,
+      "f8": 173,
+      "f9": 168,
+      "fn": 1,
+      "g": 1,
+      "h": 1,
+      "home": 1,
+      "i": 1,
+      "insert": 32324,
+      "j": 1,
+      "k": 1,
+      "l": 1,
+      "left": 32329,
+      "m": 1,
+      "menu": 1,
+      "minus": 1,
+      "n": 1,
+      "o": 1,
+      "p": 1,
+      "page_down": 1,
+      "page_up": 1,
+      "pause": 1,
+      "period": 1,
+      "print_screen": 1,
+      "q": 1,
+      "quote": 1,
+      "r": 1,
+      "right": 32328,
+      "s": 1,
+      "scroll_lock": 1,
+      "semicolon": 1,
+      "shift_left": 1,
+      "shift_right": 1,
+      "slash": 1,
+      "space": 32333,
+      "t": 1,
+      "tab": 1,
+      "tilde": 1,
+      "u": 1,
+      "up": 32326,
+      "v": 1,
+      "w": 1,
+      "win_left": 32334,
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "a": 1,
+      "acute": 1,
+      "alt_gr": 1,
+      "alt_left": 1,
+      "b": 1,
+      "backslash": 1,
+      "backspace": 1,
+      "bracket_left": 1,
+      "bracket_right": 1,
+      "c": 1,
+      "caps_lock": 1,
+      "cedilla": 1,
+      "comma": 1,
+      "ctrl_left": 1,
+      "ctrl_right": 1,
+      "d": 1,
+      "delete": 1,
+      "down": 1,
+      "e": 1,
+      "end": 1,
+      "enter": 1,
+      "equal": 1,
+      "esc": 1,
+      "f": 1,
+      "f1": 1,
+      "f10": 1,
+      "f11": 1,
+      "f12": 1,
+      "f2": 1,
+      "f3": 1,
+      "f4": 1,
+      "f5": 1,
+      "f6": 1,
+      "f7": 1,
+      "f8": 1,
+      "f9": 1,
+      "fn": 1,
+      "g": 1,
+      "h": 1,
+      "home": 1,
+      "i": 1,
+      "insert": 1,
+      "j": 1,
+      "k": 1,
+      "l": 1,
+      "left": 1,
+      "m": 1,
+      "menu": 1,
+      "minus": 1,
+      "n": 1,
+      "o": 1,
+      "p": 1,
+      "page_down": 1,
+      "page_up": 1,
+      "pause": 1,
+      "period": 1,
+      "print_screen": 1,
+      "q": 1,
+      "quote": 1,
+      "r": 1,
+      "right": 1,
+      "s": 1,
+      "scroll_lock": 1,
+      "semicolon": 1,
+      "shift_left": 1,
+      "shift_right": 1,
+      "slash": 1,
+      "space": 1,
+      "t": 1,
+      "tab": 1,
+      "tilde": 1,
+      "u": 1,
+      "up": 1,
+      "v": 1,
+      "w": 1,
+      "win_left": 1,
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "a": 1,
+      "acute": 1,
+      "alt_gr": 1,
+      "alt_left": 1,
+      "b": 1,
+      "backslash": 1,
+      "backspace": 1,
+      "bracket_left": 1,
+      "bracket_right": 1,
+      "c": 1,
+      "caps_lock": 1,
+      "cedilla": 1,
+      "comma": 1,
+      "ctrl_left": 1,
+      "ctrl_right": 1,
+      "d": 1,
+      "delete": 1,
+      "down": 1,
+      "e": 1,
+      "end": 1,
+      "enter": 1,
+      "equal": 1,
+      "esc": 1,
+      "f": 1,
+      "f1": 1,
+      "f10": 1,
+      "f11": 1,
+      "f12": 1,
+      "f2": 1,
+      "f3": 1,
+      "f4": 1,
+      "f5": 1,
+      "f6": 1,
+      "f7": 1,
+      "f8": 1,
+      "f9": 1,
+      "fn": 1,
+      "g": 1,
+      "h": 1,
+      "home": 1,
+      "i": 1,
+      "insert": 1,
+      "j": 1,
+      "k": 1,
+      "l": 1,
+      "left": 1,
+      "m": 1,
+      "menu": 1,
+      "minus": 1,
+      "n": 1,
+      "o": 1,
+      "p": 1,
+      "page_down": 1,
+      "page_up": 1,
+      "pause": 1,
+      "period": 1,
+      "print_screen": 1,
+      "q": 1,
+      "quote": 1,
+      "r": 1,
+      "right": 1,
+      "s": 1,
+      "scroll_lock": 1,
+      "semicolon": 1,
+      "shift_left": 1,
+      "shift_right": 1,
+      "slash": 1,
+      "space": 1,
+      "t": 1,
+      "tab": 1,
+      "tilde": 1,
+      "u": 1,
+      "up": 1,
+      "v": 1,
+      "w": 1,
+      "win_left": 1,
+      "x": 1,
+      "y": 1,
+      "z": 1
+    }
+  ],
+  "layout": [
+    {
+      "cells": [
+        {
+          "col": 0,
+          "row": 0
+        },
+        {
+          "col": 1,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "esc",
+      "label": "Esc",
+      "w": 1.0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 2,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f1",
+      "label": "F1",
+      "w": 1.0,
+      "x": 2.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 3,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f2",
+      "label": "F2",
+      "w": 1.0,
+      "x": 3.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 4,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f3",
+      "label": "F3",
+      "w": 1.0,
+      "x": 4.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 5,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f4",
+      "label": "F4",
+      "w": 1.0,
+      "x": 5.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 6,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f5",
+      "label": "F5",
+      "w": 1.0,
+      "x": 6.5,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 7,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f6",
+      "label": "F6",
+      "w": 1.0,
+      "x": 7.5,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 8,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f7",
+      "label": "F7",
+      "w": 1.0,
+      "x": 8.5,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 9,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f8",
+      "label": "F8",
+      "w": 1.0,
+      "x": 9.5,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 10,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f9",
+      "label": "F9",
+      "w": 1.0,
+      "x": 11.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 11,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f10",
+      "label": "F10",
+      "w": 1.0,
+      "x": 12.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 12,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f11",
+      "label": "F11",
+      "w": 1.0,
+      "x": 13.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 13,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "f12",
+      "label": "F12",
+      "w": 1.0,
+      "x": 14.0,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 0,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "quote",
+      "label": "' \"",
+      "w": 1.0,
+      "x": 0.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 1,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "1",
+      "label": "1",
+      "w": 1.0,
+      "x": 1.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 2,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "2",
+      "label": "2",
+      "w": 1.0,
+      "x": 2.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 3,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "3",
+      "label": "3",
+      "w": 1.0,
+      "x": 3.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 4,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "4",
+      "label": "4",
+      "w": 1.0,
+      "x": 4.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 5,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "5",
+      "label": "5",
+      "w": 1.0,
+      "x": 5.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 6,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "6",
+      "label": "6",
+      "w": 1.0,
+      "x": 6.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 7,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "7",
+      "label": "7",
+      "w": 1.0,
+      "x": 7.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 8,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "8",
+      "label": "8",
+      "w": 1.0,
+      "x": 8.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 9,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "9",
+      "label": "9",
+      "w": 1.0,
+      "x": 9.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 10,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "0",
+      "label": "0",
+      "w": 1.0,
+      "x": 10.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 11,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "minus",
+      "label": "- _",
+      "w": 1.0,
+      "x": 11.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 12,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "equal",
+      "label": "= +",
+      "w": 1.0,
+      "x": 12.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 13,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "backspace",
+      "label": "Backspace",
+      "w": 2.0,
+      "x": 13.0,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 0,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "tab",
+      "label": "Tab",
+      "w": 1.5,
+      "x": 0.0,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 1,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "q",
+      "label": "Q",
+      "w": 1.0,
+      "x": 1.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 2,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "w",
+      "label": "W",
+      "w": 1.0,
+      "x": 2.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 3,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "e",
+      "label": "E",
+      "w": 1.0,
+      "x": 3.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 4,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "r",
+      "label": "R",
+      "w": 1.0,
+      "x": 4.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 5,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "t",
+      "label": "T",
+      "w": 1.0,
+      "x": 5.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 6,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "y",
+      "label": "Y",
+      "w": 1.0,
+      "x": 6.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 7,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "u",
+      "label": "U",
+      "w": 1.0,
+      "x": 7.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 8,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "i",
+      "label": "I",
+      "w": 1.0,
+      "x": 8.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 9,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "o",
+      "label": "O",
+      "w": 1.0,
+      "x": 9.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 10,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "p",
+      "label": "P",
+      "w": 1.0,
+      "x": 10.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 11,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "acute",
+      "label": "´ `",
+      "w": 1.0,
+      "x": 11.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 12,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "bracket_left",
+      "label": "[ {",
+      "w": 1.0,
+      "x": 12.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 0,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "caps_lock",
+      "label": "Caps",
+      "w": 1.75,
+      "x": 0.0,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 1,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "a",
+      "label": "A",
+      "w": 1.0,
+      "x": 1.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 2,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "s",
+      "label": "S",
+      "w": 1.0,
+      "x": 2.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 3,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "d",
+      "label": "D",
+      "w": 1.0,
+      "x": 3.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 4,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "f",
+      "label": "F",
+      "w": 1.0,
+      "x": 4.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 5,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "g",
+      "label": "G",
+      "w": 1.0,
+      "x": 5.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 6,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "h",
+      "label": "H",
+      "w": 1.0,
+      "x": 6.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 7,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "j",
+      "label": "J",
+      "w": 1.0,
+      "x": 7.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 8,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "k",
+      "label": "K",
+      "w": 1.0,
+      "x": 8.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 9,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "l",
+      "label": "L",
+      "w": 1.0,
+      "x": 9.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 10,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "cedilla",
+      "label": "Ç",
+      "w": 1.0,
+      "x": 10.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 11,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "tilde",
+      "label": "~ ^",
+      "w": 1.0,
+      "x": 11.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 12,
+          "row": 3
+        }
+      ],
+      "h": 1.0,
+      "id": "bracket_right",
+      "label": "] }",
+      "w": 1.0,
+      "x": 12.75,
+      "y": 3.25
+    },
+    {
+      "cells": [
+        {
+          "col": 13,
+          "row": 3
+        }
+      ],
+      "h": 2.0,
+      "id": "enter",
+      "label": "Enter",
+      "w": 1.5,
+      "x": 13.5,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 0,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "shift_left",
+      "label": "Shift",
+      "w": 1.25,
+      "x": 0.0,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 11,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "backslash",
+      "label": "\\ |",
+      "w": 1.0,
+      "x": 1.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 1,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "z",
+      "label": "Z",
+      "w": 1.0,
+      "x": 2.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 2,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "x",
+      "label": "X",
+      "w": 1.0,
+      "x": 3.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 3,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "c",
+      "label": "C",
+      "w": 1.0,
+      "x": 4.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 4,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "v",
+      "label": "V",
+      "w": 1.0,
+      "x": 5.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 5,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "b",
+      "label": "B",
+      "w": 1.0,
+      "x": 6.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 6,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "n",
+      "label": "N",
+      "w": 1.0,
+      "x": 7.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 7,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "m",
+      "label": "M",
+      "w": 1.0,
+      "x": 8.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 8,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "comma",
+      "label": ", <",
+      "w": 1.0,
+      "x": 9.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 9,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "period",
+      "label": ". >",
+      "w": 1.0,
+      "x": 10.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 10,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "semicolon",
+      "label": "; :",
+      "w": 1.0,
+      "x": 11.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 12,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "slash",
+      "label": "/ ?",
+      "w": 1.0,
+      "x": 12.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 13,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "shift_right",
+      "label": "Shift",
+      "w": 1.75,
+      "x": 13.25,
+      "y": 4.25
+    },
+    {
+      "cells": [
+        {
+          "col": 0,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "ctrl_left",
+      "label": "Ctrl",
+      "w": 1.25,
+      "x": 0.0,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 1,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "win_left",
+      "label": "Win",
+      "w": 1.25,
+      "x": 1.25,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 2,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "alt_left",
+      "label": "Alt",
+      "w": 1.25,
+      "x": 2.5,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 5,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "space",
+      "label": "",
+      "w": 6.25,
+      "x": 3.75,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 8,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "alt_gr",
+      "label": "AltGr",
+      "w": 1.25,
+      "x": 10.0,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 9,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "fn",
+      "label": "Fn",
+      "w": 1.25,
+      "x": 11.25,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 10,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "menu",
+      "label": "Menu",
+      "w": 1.25,
+      "x": 12.5,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 13,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "ctrl_right",
+      "label": "Ctrl",
+      "w": 1.25,
+      "x": 13.75,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 14,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "print_screen",
+      "label": "PrtSc",
+      "w": 1.0,
+      "x": 15.25,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 15,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "scroll_lock",
+      "label": "ScrLk",
+      "w": 1.0,
+      "x": 16.25,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 16,
+          "row": 0
+        }
+      ],
+      "h": 1.0,
+      "id": "pause",
+      "label": "Pause",
+      "w": 1.0,
+      "x": 17.25,
+      "y": 0.0
+    },
+    {
+      "cells": [
+        {
+          "col": 14,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "insert",
+      "label": "Ins",
+      "w": 1.0,
+      "x": 15.25,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 15,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "home",
+      "label": "Home",
+      "w": 1.0,
+      "x": 16.25,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 16,
+          "row": 1
+        }
+      ],
+      "h": 1.0,
+      "id": "page_up",
+      "label": "PgUp",
+      "w": 1.0,
+      "x": 17.25,
+      "y": 1.25
+    },
+    {
+      "cells": [
+        {
+          "col": 14,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "delete",
+      "label": "Del",
+      "w": 1.0,
+      "x": 15.25,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 15,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "end",
+      "label": "End",
+      "w": 1.0,
+      "x": 16.25,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 16,
+          "row": 2
+        }
+      ],
+      "h": 1.0,
+      "id": "page_down",
+      "label": "PgDn",
+      "w": 1.0,
+      "x": 17.25,
+      "y": 2.25
+    },
+    {
+      "cells": [
+        {
+          "col": 14,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "left",
+      "label": "←",
+      "w": 1.0,
+      "x": 15.25,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 15,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "down",
+      "label": "↓",
+      "w": 1.0,
+      "x": 16.25,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 16,
+          "row": 5
+        }
+      ],
+      "h": 1.0,
+      "id": "right",
+      "label": "→",
+      "w": 1.0,
+      "x": 17.25,
+      "y": 5.25
+    },
+    {
+      "cells": [
+        {
+          "col": 14,
+          "row": 4
+        },
+        {
+          "col": 15,
+          "row": 4
+        },
+        {
+          "col": 16,
+          "row": 4
+        }
+      ],
+      "h": 1.0,
+      "id": "up",
+      "label": "↑",
+      "w": 1.0,
+      "x": 16.25,
+      "y": 4.25
+    }
+  ],
+  "state": {
+    "keyboard": {
+      "backup": {
+        "state": "exists"
+      },
+      "colors": {
+        "0": "#FFFFFF",
+        "1": "#FFFFFF",
+        "2": "#FFFFFF",
+        "3": "#FFFFFF",
+        "4": "#FFFFFF",
+        "5": "#FFFFFF",
+        "6": "#FFFFFF",
+        "7": "#FFFFFF",
+        "8": "#FFFFFF",
+        "9": "#FFFFFF",
+        "a": "#FF3C3C",
+        "acute": "#FFFFFF",
+        "alt_gr": "#FFFFFF",
+        "alt_left": "#FFFFFF",
+        "b": "#FFFFFF",
+        "backslash": "#FFFFFF",
+        "backspace": "#FFFFFF",
+        "bracket_left": "#FFFFFF",
+        "bracket_right": "#FFFFFF",
+        "c": "#FFFFFF",
+        "caps_lock": "#FFFFFF",
+        "cedilla": "#FFFFFF",
+        "comma": "#FFFFFF",
+        "ctrl_left": "#FFFFFF",
+        "ctrl_right": "#FFFFFF",
+        "d": "#FF3C3C",
+        "delete": "#FFFFFF",
+        "down": "#FFFFFF",
+        "e": "#FFFFFF",
+        "end": "#FFFFFF",
+        "enter": "#FFFFFF",
+        "equal": "#FFFFFF",
+        "esc": "#FFFFFF",
+        "f": "#FFFFFF",
+        "f1": "#FFFFFF",
+        "f10": "#FFFFFF",
+        "f11": "#FFFFFF",
+        "f12": "#FFFFFF",
+        "f2": "#FFFFFF",
+        "f3": "#FFFFFF",
+        "f4": "#FFFFFF",
+        "f5": "#FFFFFF",
+        "f6": "#FFFFFF",
+        "f7": "#FFFFFF",
+        "f8": "#FFFFFF",
+        "f9": "#FFFFFF",
+        "fn": "#FFFFFF",
+        "g": "#FFFFFF",
+        "h": "#FFFFFF",
+        "home": "#FFFFFF",
+        "i": "#FFFFFF",
+        "insert": "#FFFFFF",
+        "j": "#FFFFFF",
+        "k": "#FFFFFF",
+        "l": "#FFFFFF",
+        "left": "#FFFFFF",
+        "m": "#FFFFFF",
+        "menu": "#FFFFFF",
+        "minus": "#FFFFFF",
+        "n": "#FFFFFF",
+        "o": "#FFFFFF",
+        "p": "#FFFFFF",
+        "page_down": "#FFFFFF",
+        "page_up": "#FFFFFF",
+        "pause": "#FFFFFF",
+        "period": "#FFFFFF",
+        "print_screen": "#FFFFFF",
+        "q": "#FFFFFF",
+        "quote": "#FFFFFF",
+        "r": "#FFFFFF",
+        "right": "#FFFFFF",
+        "s": "#FF3C3C",
+        "scroll_lock": "#FFFFFF",
+        "semicolon": "#FFFFFF",
+        "shift_left": "#FFFFFF",
+        "shift_right": "#FFFFFF",
+        "slash": "#FFFFFF",
+        "space": "#FFFFFF",
+        "t": "#FFFFFF",
+        "tab": "#FFFFFF",
+        "tilde": "#FFFFFF",
+        "u": "#FFFFFF",
+        "up": "#FFFFFF",
+        "v": "#FFFFFF",
+        "w": "#FF3C3C",
+        "win_left": "#FFFFFF",
+        "x": "#FFFFFF",
+        "y": "#FFFFFF",
+        "z": "#FFFFFF"
+      },
+      "effects": 5,
+      "firmware": "1.0",
+      "layers": [
+        {
+          "0": 39,
+          "1": 30,
+          "2": 31,
+          "3": 32,
+          "4": 33,
+          "5": 34,
+          "6": 35,
+          "7": 36,
+          "8": 37,
+          "9": 38,
+          "a": 4,
+          "acute": 47,
+          "alt_gr": 230,
+          "alt_left": 226,
+          "b": 5,
+          "backslash": 100,
+          "backspace": 42,
+          "bracket_left": 48,
+          "bracket_right": 50,
+          "c": 6,
+          "caps_lock": 57,
+          "cedilla": 51,
+          "comma": 54,
+          "ctrl_left": 224,
+          "ctrl_right": 228,
+          "d": 7,
+          "delete": 76,
+          "down": 81,
+          "e": 8,
+          "end": 77,
+          "enter": 40,
+          "equal": 46,
+          "esc": 41,
+          "f": 9,
+          "f1": 58,
+          "f10": 67,
+          "f11": 68,
+          "f12": 69,
+          "f2": 59,
+          "f3": 60,
+          "f4": 61,
+          "f5": 62,
+          "f6": 63,
+          "f7": 64,
+          "f8": 65,
+          "f9": 66,
+          "fn": 21025,
+          "g": 10,
+          "h": 11,
+          "home": 74,
+          "i": 12,
+          "insert": 73,
+          "j": 13,
+          "k": 14,
+          "l": 15,
+          "left": 80,
+          "m": 16,
+          "menu": 101,
+          "minus": 45,
+          "n": 17,
+          "o": 18,
+          "p": 19,
+          "page_down": 78,
+          "page_up": 75,
+          "pause": 32336,
+          "period": 55,
+          "print_screen": 70,
+          "q": 20,
+          "quote": 53,
+          "r": 21,
+          "right": 79,
+          "s": 22,
+          "scroll_lock": 71,
+          "semicolon": 56,
+          "shift_left": 225,
+          "shift_right": 229,
+          "slash": 135,
+          "space": 44,
+          "t": 23,
+          "tab": 43,
+          "tilde": 52,
+          "u": 24,
+          "up": 82,
+          "v": 25,
+          "w": 26,
+          "win_left": 227,
+          "x": 27,
+          "y": 28,
+          "z": 29
+        },
+        {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "a": 1,
+          "acute": 1,
+          "alt_gr": 1,
+          "alt_left": 1,
+          "b": 1,
+          "backslash": 1,
+          "backspace": 1,
+          "bracket_left": 1,
+          "bracket_right": 1,
+          "c": 1,
+          "caps_lock": 1,
+          "cedilla": 1,
+          "comma": 1,
+          "ctrl_left": 1,
+          "ctrl_right": 1,
+          "d": 1,
+          "delete": 1,
+          "down": 32327,
+          "e": 1,
+          "end": 1,
+          "enter": 1,
+          "equal": 1,
+          "esc": 32335,
+          "f": 1,
+          "f1": 179,
+          "f10": 170,
+          "f11": 169,
+          "f12": 177,
+          "f2": 181,
+          "f3": 178,
+          "f4": 175,
+          "f5": 172,
+          "f6": 171,
+          "f7": 174,
+          "f8": 173,
+          "f9": 168,
+          "fn": 1,
+          "g": 1,
+          "h": 1,
+          "home": 1,
+          "i": 1,
+          "insert": 32324,
+          "j": 1,
+          "k": 1,
+          "l": 1,
+          "left": 32329,
+          "m": 1,
+          "menu": 1,
+          "minus": 1,
+          "n": 1,
+          "o": 1,
+          "p": 1,
+          "page_down": 1,
+          "page_up": 1,
+          "pause": 1,
+          "period": 1,
+          "print_screen": 1,
+          "q": 1,
+          "quote": 1,
+          "r": 1,
+          "right": 32328,
+          "s": 1,
+          "scroll_lock": 1,
+          "semicolon": 1,
+          "shift_left": 1,
+          "shift_right": 1,
+          "slash": 1,
+          "space": 32333,
+          "t": 1,
+          "tab": 1,
+          "tilde": 1,
+          "u": 1,
+          "up": 32326,
+          "v": 1,
+          "w": 1,
+          "win_left": 32334,
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      ],
+      "lights": {
+        "brightness": 255,
+        "color": "#FFFFFF",
+        "effect": 4,
+        "on": true,
+        "speed": 4
+      },
+      "macro_bytes": 480,
+      "macros": [
+        [
+          {
+            "do": "down",
+            "value": 224
+          },
+          {
+            "do": "tap",
+            "value": 6
+          },
+          {
+            "do": "up",
+            "value": 224
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "number": null,
+      "protocol": 1,
+      "restorable": false,
+      "status": null,
+      "unsaved": false
+    },
+    "status": "connected"
+  },
+  "stateV2": {
+    "keyboard": {
+      "backup": {
+        "state": "exists"
+      },
+      "colors": {
+        "0": "#FFFFFF",
+        "1": "#FFFFFF",
+        "2": "#FFFFFF",
+        "3": "#FFFFFF",
+        "4": "#FFFFFF",
+        "5": "#FFFFFF",
+        "6": "#FFFFFF",
+        "7": "#FFFFFF",
+        "8": "#FFFFFF",
+        "9": "#FFFFFF",
+        "a": "#FF3C3C",
+        "acute": "#FFFFFF",
+        "alt_gr": "#FFFFFF",
+        "alt_left": "#FFFFFF",
+        "b": "#FFFFFF",
+        "backslash": "#FFFFFF",
+        "backspace": "#FFFFFF",
+        "bracket_left": "#FFFFFF",
+        "bracket_right": "#FFFFFF",
+        "c": "#FFFFFF",
+        "caps_lock": "#FFFFFF",
+        "cedilla": "#FFFFFF",
+        "comma": "#FFFFFF",
+        "ctrl_left": "#FFFFFF",
+        "ctrl_right": "#FFFFFF",
+        "d": "#FF3C3C",
+        "delete": "#FFFFFF",
+        "down": "#FFFFFF",
+        "e": "#FFFFFF",
+        "end": "#FFFFFF",
+        "enter": "#FFFFFF",
+        "equal": "#FFFFFF",
+        "esc": "#FFFFFF",
+        "f": "#FFFFFF",
+        "f1": "#FFFFFF",
+        "f10": "#FFFFFF",
+        "f11": "#FFFFFF",
+        "f12": "#FFFFFF",
+        "f2": "#FFFFFF",
+        "f3": "#FFFFFF",
+        "f4": "#FFFFFF",
+        "f5": "#FFFFFF",
+        "f6": "#FFFFFF",
+        "f7": "#FFFFFF",
+        "f8": "#FFFFFF",
+        "f9": "#FFFFFF",
+        "fn": "#FFFFFF",
+        "g": "#FFFFFF",
+        "h": "#FFFFFF",
+        "home": "#FFFFFF",
+        "i": "#FFFFFF",
+        "insert": "#FFFFFF",
+        "j": "#FFFFFF",
+        "k": "#FFFFFF",
+        "l": "#FFFFFF",
+        "left": "#FFFFFF",
+        "m": "#FFFFFF",
+        "menu": "#FFFFFF",
+        "minus": "#FFFFFF",
+        "n": "#FFFFFF",
+        "o": "#FFFFFF",
+        "p": "#FFFFFF",
+        "page_down": "#FFFFFF",
+        "page_up": "#FFFFFF",
+        "pause": "#FFFFFF",
+        "period": "#FFFFFF",
+        "print_screen": "#FFFFFF",
+        "q": "#FFFFFF",
+        "quote": "#FFFFFF",
+        "r": "#FFFFFF",
+        "right": "#FFFFFF",
+        "s": "#FF3C3C",
+        "scroll_lock": "#FFFFFF",
+        "semicolon": "#FFFFFF",
+        "shift_left": "#FFFFFF",
+        "shift_right": "#FFFFFF",
+        "slash": "#FFFFFF",
+        "space": "#FFFFFF",
+        "t": "#FFFFFF",
+        "tab": "#FFFFFF",
+        "tilde": "#FFFFFF",
+        "u": "#FFFFFF",
+        "up": "#FFFFFF",
+        "v": "#FFFFFF",
+        "w": "#FF3C3C",
+        "win_left": "#FFFFFF",
+        "x": "#FFFFFF",
+        "y": "#FFFFFF",
+        "z": "#FFFFFF"
+      },
+      "effects": 8,
+      "firmware": "2.0",
+      "layers": [
+        {
+          "0": 39,
+          "1": 30,
+          "2": 31,
+          "3": 32,
+          "4": 33,
+          "5": 34,
+          "6": 35,
+          "7": 36,
+          "8": 37,
+          "9": 38,
+          "a": 4,
+          "acute": 47,
+          "alt_gr": 230,
+          "alt_left": 226,
+          "b": 5,
+          "backslash": 100,
+          "backspace": 42,
+          "bracket_left": 48,
+          "bracket_right": 50,
+          "c": 6,
+          "caps_lock": 57,
+          "cedilla": 51,
+          "comma": 54,
+          "ctrl_left": 224,
+          "ctrl_right": 228,
+          "d": 7,
+          "delete": 76,
+          "down": 81,
+          "e": 8,
+          "end": 77,
+          "enter": 40,
+          "equal": 46,
+          "esc": 41,
+          "f": 9,
+          "f1": 58,
+          "f10": 67,
+          "f11": 68,
+          "f12": 69,
+          "f2": 59,
+          "f3": 60,
+          "f4": 61,
+          "f5": 62,
+          "f6": 63,
+          "f7": 64,
+          "f8": 65,
+          "f9": 66,
+          "fn": 21025,
+          "g": 10,
+          "h": 11,
+          "home": 74,
+          "i": 12,
+          "insert": 73,
+          "j": 13,
+          "k": 14,
+          "l": 15,
+          "left": 80,
+          "m": 16,
+          "menu": 101,
+          "minus": 45,
+          "n": 17,
+          "o": 18,
+          "p": 19,
+          "page_down": 78,
+          "page_up": 75,
+          "pause": 32336,
+          "period": 55,
+          "print_screen": 70,
+          "q": 20,
+          "quote": 53,
+          "r": 21,
+          "right": 79,
+          "s": 22,
+          "scroll_lock": 71,
+          "semicolon": 56,
+          "shift_left": 225,
+          "shift_right": 229,
+          "slash": 135,
+          "space": 44,
+          "t": 23,
+          "tab": 43,
+          "tilde": 52,
+          "u": 24,
+          "up": 82,
+          "v": 25,
+          "w": 26,
+          "win_left": 227,
+          "x": 27,
+          "y": 28,
+          "z": 29
+        },
+        {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "a": 1,
+          "acute": 1,
+          "alt_gr": 1,
+          "alt_left": 1,
+          "b": 1,
+          "backslash": 1,
+          "backspace": 1,
+          "bracket_left": 1,
+          "bracket_right": 1,
+          "c": 1,
+          "caps_lock": 1,
+          "cedilla": 1,
+          "comma": 1,
+          "ctrl_left": 1,
+          "ctrl_right": 1,
+          "d": 1,
+          "delete": 1,
+          "down": 32327,
+          "e": 1,
+          "end": 1,
+          "enter": 1,
+          "equal": 1,
+          "esc": 32335,
+          "f": 1,
+          "f1": 179,
+          "f10": 170,
+          "f11": 169,
+          "f12": 177,
+          "f2": 181,
+          "f3": 178,
+          "f4": 175,
+          "f5": 172,
+          "f6": 171,
+          "f7": 174,
+          "f8": 173,
+          "f9": 168,
+          "fn": 1,
+          "g": 1,
+          "h": 1,
+          "home": 1,
+          "i": 1,
+          "insert": 32324,
+          "j": 1,
+          "k": 1,
+          "l": 1,
+          "left": 32329,
+          "m": 1,
+          "menu": 1,
+          "minus": 1,
+          "n": 1,
+          "o": 1,
+          "p": 1,
+          "page_down": 1,
+          "page_up": 1,
+          "pause": 1,
+          "period": 1,
+          "print_screen": 1,
+          "q": 1,
+          "quote": 1,
+          "r": 1,
+          "right": 32328,
+          "s": 1,
+          "scroll_lock": 1,
+          "semicolon": 1,
+          "shift_left": 1,
+          "shift_right": 1,
+          "slash": 1,
+          "space": 32333,
+          "t": 1,
+          "tab": 1,
+          "tilde": 1,
+          "u": 1,
+          "up": 32326,
+          "v": 1,
+          "w": 1,
+          "win_left": 32334,
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "a": 1,
+          "acute": 1,
+          "alt_gr": 1,
+          "alt_left": 1,
+          "b": 1,
+          "backslash": 1,
+          "backspace": 1,
+          "bracket_left": 1,
+          "bracket_right": 1,
+          "c": 1,
+          "caps_lock": 1,
+          "cedilla": 1,
+          "comma": 1,
+          "ctrl_left": 1,
+          "ctrl_right": 1,
+          "d": 1,
+          "delete": 1,
+          "down": 1,
+          "e": 1,
+          "end": 1,
+          "enter": 1,
+          "equal": 1,
+          "esc": 1,
+          "f": 1,
+          "f1": 1,
+          "f10": 1,
+          "f11": 1,
+          "f12": 1,
+          "f2": 1,
+          "f3": 1,
+          "f4": 1,
+          "f5": 1,
+          "f6": 1,
+          "f7": 1,
+          "f8": 1,
+          "f9": 1,
+          "fn": 1,
+          "g": 1,
+          "h": 1,
+          "home": 1,
+          "i": 1,
+          "insert": 1,
+          "j": 1,
+          "k": 1,
+          "l": 1,
+          "left": 1,
+          "m": 1,
+          "menu": 1,
+          "minus": 1,
+          "n": 1,
+          "o": 1,
+          "p": 1,
+          "page_down": 1,
+          "page_up": 1,
+          "pause": 1,
+          "period": 1,
+          "print_screen": 1,
+          "q": 1,
+          "quote": 1,
+          "r": 1,
+          "right": 1,
+          "s": 1,
+          "scroll_lock": 1,
+          "semicolon": 1,
+          "shift_left": 1,
+          "shift_right": 1,
+          "slash": 1,
+          "space": 1,
+          "t": 1,
+          "tab": 1,
+          "tilde": 1,
+          "u": 1,
+          "up": 1,
+          "v": 1,
+          "w": 1,
+          "win_left": 1,
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "a": 1,
+          "acute": 1,
+          "alt_gr": 1,
+          "alt_left": 1,
+          "b": 1,
+          "backslash": 1,
+          "backspace": 1,
+          "bracket_left": 1,
+          "bracket_right": 1,
+          "c": 1,
+          "caps_lock": 1,
+          "cedilla": 1,
+          "comma": 1,
+          "ctrl_left": 1,
+          "ctrl_right": 1,
+          "d": 1,
+          "delete": 1,
+          "down": 1,
+          "e": 1,
+          "end": 1,
+          "enter": 1,
+          "equal": 1,
+          "esc": 1,
+          "f": 1,
+          "f1": 1,
+          "f10": 1,
+          "f11": 1,
+          "f12": 1,
+          "f2": 1,
+          "f3": 1,
+          "f4": 1,
+          "f5": 1,
+          "f6": 1,
+          "f7": 1,
+          "f8": 1,
+          "f9": 1,
+          "fn": 1,
+          "g": 1,
+          "h": 1,
+          "home": 1,
+          "i": 1,
+          "insert": 1,
+          "j": 1,
+          "k": 1,
+          "l": 1,
+          "left": 1,
+          "m": 1,
+          "menu": 1,
+          "minus": 1,
+          "n": 1,
+          "o": 1,
+          "p": 1,
+          "page_down": 1,
+          "page_up": 1,
+          "pause": 1,
+          "period": 1,
+          "print_screen": 1,
+          "q": 1,
+          "quote": 1,
+          "r": 1,
+          "right": 1,
+          "s": 1,
+          "scroll_lock": 1,
+          "semicolon": 1,
+          "shift_left": 1,
+          "shift_right": 1,
+          "slash": 1,
+          "space": 1,
+          "t": 1,
+          "tab": 1,
+          "tilde": 1,
+          "u": 1,
+          "up": 1,
+          "v": 1,
+          "w": 1,
+          "win_left": 1,
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      ],
+      "lights": {
+        "brightness": 255,
+        "color": "#FFFFFF",
+        "effect": 4,
+        "on": true,
+        "speed": 4
+      },
+      "macro_bytes": 480,
+      "macros": [
+        [
+          {
+            "do": "down",
+            "value": 224
+          },
+          {
+            "do": "tap",
+            "value": 6
+          },
+          {
+            "do": "up",
+            "value": 224
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "number": null,
+      "protocol": 2,
+      "restorable": false,
+      "status": {
+        "pc_colors": false,
+        "unsaved": 0,
+        "win_locked": false
+      },
+      "unsaved": false
+    },
+    "status": "connected"
+  }
+}
