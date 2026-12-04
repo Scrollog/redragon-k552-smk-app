@@ -14,7 +14,7 @@ day the user confirmed by hand, with protocol 2: normal typing, the 8 effects wi
 colors of WASD, A on Caps Lock, Mute on Fn 2 + A, a repeating volume macro, and undoing. Not done
 with protocol 2: SAVE and RESET of lights, colors and macros, and NUMBER.
 
-- USB protocol (the contract): [redragon-k552-app.md](https://github.com/Scrollog/smk-reddragon-k552-brb/blob/main/docs/keyboards/redragon-k552-app.md)
+- USB protocol (the contract): [redragon-k552-app.md](https://github.com/Scrollog/redragon-k552-smk-firmware/blob/main/docs/keyboards/redragon-k552-app.md)
 - Firmware changes wanted later: [firmware-v2.md](firmware-v2.md)
 
 **On the real keyboard, every command has been tested** (SAVE and RESET with the keys only).

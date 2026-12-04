@@ -5,8 +5,8 @@ Changes wanted in the K552 firmware (`smk`), to be made **in one single flash**.
 **Status: made, built, tested in the emulator, and flashed on 2026-12-04 (read back and equal to
 the file). The user tried the main functions on the
 real keyboard, and they work; the complete checklist is not reported yet.** The exact protocol, approved by the user, is in
-[redragon-k552-app.md](https://github.com/Scrollog/smk-reddragon-k552-brb/blob/main/docs/keyboards/redragon-k552-app.md)
-(the `smk` copy on this PC is newer until it is committed). The build is in
+[redragon-k552-app.md](https://github.com/Scrollog/redragon-k552-smk-firmware/blob/main/docs/keyboards/redragon-k552-app.md),
+in the [firmware repository](https://github.com/Scrollog/redragon-k552-smk-firmware) (merged into main on 2026-12-04). The build is in
 `smk/build_k552_v2`.
 
 ## Room used

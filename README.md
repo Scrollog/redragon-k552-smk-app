@@ -1,8 +1,11 @@
-# K552 app
+# Redragon K552 SMK app
 
-A Windows desktop app to set up the **Redragon K552 ABNT2** keyboard running the
-[SMK firmware](https://github.com/Scrollog/smk-reddragon-k552-brb). Change what each key does,
-the lights, the color of each key and the macros, without a driver.
+A Windows desktop app to set up the **Redragon K552 ABNT2** keyboard running the SMK firmware.
+Change what each key does, the lights, the color of each key and the macros, without a driver.
+
+> **Firmware:** this app needs the keyboard to run the SMK firmware from
+> [redragon-k552-smk-firmware](https://github.com/Scrollog/redragon-k552-smk-firmware). That repository has the firmware, how to flash it, and
+> the USB protocol the app uses.
 
 ![Keys screen](docs/screenshots/keys.png)
 
@@ -37,7 +40,7 @@ locked, and a green dot on Caps Lock and Scroll Lock when they are on.
 
 ## What you need
 
-- A Redragon K552 ABNT2 with the SMK firmware. Firmware 1 works; firmware 2 adds the Fn 2 and
+- A Redragon K552 ABNT2 with the [SMK firmware](https://github.com/Scrollog/redragon-k552-smk-firmware). Firmware 1 works; firmware 2 adds the Fn 2 and
   Fn 3 layers, three more effects, macro modes, media keys in macros and the keyboard status.
 - The USB cable, with the keyboard switch on USB (not wireless).
 - Windows 10 or 11.
